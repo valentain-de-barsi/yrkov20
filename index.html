@@ -3,57 +3,136 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Архив / Главная</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="google-site-verification" content="wZN91YtJ9MJrxnp9TAlOOzaGAGusO7QZR2E8BnzFeyI" />
+    <title>Главная — Хуровый сайт</title>
+    
+    <!-- Стили для инфобокса и страницы -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212; /* под ваш темный стиль сайта */
+            color: #fff;
+            margin: 0;
+            padding: 20px;
+        }
+        .infobox {
+            border: 1px solid #a2a9b1;
+            background-color: #f8f9fa;
+            width: 22em;
+            font-size: 90%;
+            line-height: 1.6em;
+            padding: 4px;
+            border-spacing: 0;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+            color: #000; /* текст внутри светлого инфобокса должен быть темным */
+        }
+        .infobox-header {
+            background-color: #cedff2;
+            text-align: center;
+            font-size: 110%;
+            padding: 0.2em;
+            border-bottom: 1px solid #a2a9b1;
+            font-family: Verdana, sans-serif;
+        }
+        .infobox-subheader {
+            text-align: center;
+            font-size: 100%;
+            padding: 0.2em;
+            font-style: italic;
+            color: #555;
+            font-family: Verdana, sans-serif;
+        }
+        .infobox-label {
+            background-color: #eaecf0;
+            padding: 0.2em;
+            font-weight: bold;
+            width: 30%;
+            border-bottom: 1px solid #a2a9b1;
+            vertical-align: top;
+            font-family: Arial, sans-serif;
+        }
+        .infobox-data {
+            padding: 0.2em;
+            border-bottom: 1px solid #a2a9b1;
+            vertical-align: top;
+            font-family: Arial, sans-serif;
+        }
+        .infobox-row {
+            border-bottom: 1px solid #a2a9b1;
+        }
+        .infobox-image {
+            text-align: center;
+            padding: 0.2em;
+        }
+        .infobox a {
+            font-family: Arial, sans-serif;
+            color: #0645ad;
+        }
+    </style>
 </head>
 <body>
 
-    <!-- Шапка сайта -->
-    <header class="header">
-        <h1 class="logo">АРХИВ ПРОЕКТОВ</h1>
-        <nav class="nav">
-            <a href="index.html" class="active">Главная</a>
-            <a href="games/fnf.html">FNF</a>
-            <a href="games/osu.html">osu!</a>
-            <a href="texts/index.html">Тексты</a>
-        </nav>
-    </header>
+    <!-- Шапка или приветствие сайта -->
+    <h1>Добро пожаловать на Хуровый сайт</h1>
 
-    <!-- Основной контент -->
-    <main class="container">
-
-        <!-- Секция с проигрывателем саундтрека страницы -->
-        <section class="card audio-card">
-            <h2>🎵 Саундтрек раздела</h2>
-            <audio controls src="media/track.mp3" class="audio-player"></audio>
-        </section>
-
-        <!-- Галерея с картинками произвольного размера -->
-        <section class="card">
-            <h2>📸 Галерея и скриншоты</h2>
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="media/cover.png" alt="Обложка" class="zoomable">
-                    <p class="caption">Обложка альбома / проекта</p>
-                </div>
-                <div class="gallery-item">
-                    <img src="media/screenshot.png" alt="Скриншот" class="zoomable">
-                    <p class="caption">Скриншот из игры</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Блок скачивания файлов и модов -->
-        <section class="card">
-            <h2>💾 Файлы и архивы модов</h2>
-            <div class="download-list">
-                <a href="archives/mod.zip" class="btn-download">
-                    <span>Скачать мод (.zip)</span>
-                </a>
-            </div>
-        </section>
-
-    </main>
+    <!-- Вставляем сам инфобокс -->
+    <table class="infobox">
+        <tr>
+            <td colspan="2" class="infobox-header">Юрков Александр Иванович</td>
+        </tr>
+        <tr>
+            <td colspan="2" class="infobox-subheader">сах. александэр йuрков</td>
+        </tr>
+        <tr class="infobox-row infobox-image">
+            <td colspan="2"><img src="https://i.ibb.co/7ycbtjX/photo-2024-04-19-18-11-00.jpg" alt="Фото Юркова Александра Ивановича" width="200"><br>Фото 19 апреля 2024 года</td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Псевдонимы</td>
+            <td class="infobox-data">Мистер Хуро (Хуросик), DG Sagher, Абрахам Язвительный, Интимный Снег, yrkov20, Костян Ромб, мистер Имя Изменить, Тигран, Мухаммёд, Евдаким Пинг-Понгич</td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Дата рождения</td>
+            <td class="infobox-data">22 февраля 2009 года</td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Место рождения</td>
+            <td class="infobox-data"><a href="https://ru.wikipedia.org/wiki/%D0%98%D0%B6%D0%B5%D0%B2%D1%81%D0%BA" target="_blank">Ижевск</a>, <a href="https://ru.wikipedia.org/wiki/%D0%A3%D0%B4%D0%BC%D1%83%D1%80%D1%82%D0%B8%D1%8F" target="_blank">республика Удмуртия</a></td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Гражданство</td>
+            <td class="infobox-data"><a href="https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/23px-Flag_of_Russia.svg.png" alt="Россия"></a> Россия</td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Умер</td>
+            <td class="infobox-data">Пока не умер</td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Род деятельности</td>
+            <td class="infobox-data">Художник, музыкант, поэт, писатель, аниматор, сценарист, график, скульптор</td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Годы активности</td>
+            <td class="infobox-data">2018 — <a title="настоящее время">н.в.</a></td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Жанр</td>
+            <td class="infobox-data">Художник, график</td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Стиль</td>
+            <td class="infobox-data">
+                <a href="https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D1%82%D0%B8%D0%BC%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B8%D0%B7%D0%BC" target="_blank">Постимпрессионизм</a>, <a href="https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B8%D0%BA%D0%B0%D1%82%D1%83%D1%80%D0%B0" target="_blank">карикатура</a>, <a href="https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D1%82%D0%B5%D1%81%D0%BA" target="_blank">гротеск</a>, <a href="https://ru.wikipedia.org/wiki/%D0%A1%D1%8E%D1%80%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC" target="_blank">сюрреализм</a>, <a href="https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B1%D0%B8%D0%B7%D0%BC" target="_blank">кубизм</a>, коллаж
+            </td>
+        </tr>
+        <tr class="infobox-row">
+            <td class="infobox-label">Автограф</td>
+            <td class="infobox-data">
+                <img src="https://i.ibb.co/4NxqL11/1-2.png" alt="Автограф" width="200">
+            </td>
+        </tr>
+    </table>
 
 </body>
 </html>
