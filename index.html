@@ -133,6 +133,31 @@
             </td>
         </tr>
     </table>
+<!-- Фиксированный музыкальный плеер внизу экрана -->
+<div class="bottom-audio-player">
+    <audio id="bg-audio" loop>
+        <source src="assets/audio/your-track.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+    </audio>
+    
+    <div class="player-controls">
+        <button id="play-btn" onclick="togglePlay()">▶</button>
+        <button id="stop-btn" onclick="stopAudio()">■</button>
+        <span id="current-time">00:00</span>
+        <input type="range" id="seek-bar" value="0" max="100" step="0.1" oninput="seekAudio()">
+        <span id="duration">03:28</span>
+        
+        <div class="volume-container">
+            <span>🔊</span>
+            <input type="range" id="volume-bar" min="0" max="1" step="0.05" value="0.7" oninput="setVolume()">
+        </div>
+        
+        <div class="track-info">
+            <span class="track-title">Название трека</span>
+            <span class="track-artist">JunkVal</span>
+        </div>
+    </div>
+</div>
 
 </body>
 </html>
