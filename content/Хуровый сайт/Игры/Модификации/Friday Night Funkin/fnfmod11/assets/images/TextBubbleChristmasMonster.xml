@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TextBubbleChristmasMonster.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Text Christmas Monster0000" x="0" y="0" width="289" height="137" frameX="-1693" frameY="-875" frameWidth="3861" frameHeight="2023"/>
+	<SubTexture name="Text Christmas Monster0001" x="289" y="0" width="2075" height="1081" frameX="-846" frameY="-437" frameWidth="3861" frameHeight="2023"/>
+	<SubTexture name="Text Christmas Monster0002" x="2364" y="0" width="3861" height="2023"/>
+	<SubTexture name="Text Christmas Monster0003" x="0" y="2023" width="3643" height="1836" frameX="-103" frameY="-87" frameWidth="3861" frameHeight="2023"/>
+	<SubTexture name="Text Christmas Monster0004" x="0" y="2023" width="3643" height="1836" frameX="-103" frameY="-87" frameWidth="3861" frameHeight="2023"/>
+</TextureAtlas>

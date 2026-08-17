@@ -1,0 +1,37 @@
+{
+  "description": "0.9.0\n\nпеределан все языки (некоторые поломались)\n\nхрамы овцы без яйца, глир домы стали встречатся реже\nновый моб кукусик\nновый данж кукусиклэнд\nновый блок косгир\nновые деревья в синем биоме\nадские башни и адские дома добавлены в адскую дрочильню\nв адской дрочильне спавняться больше мобов которые хотят тебя убить\nдобавлен новый блок шлюп\nшлюповые камни спавнятся в воде\nглардимовая руда и Бахчирикимикапрекустодоманиюмная руда спавнятся чаще\nБахчирикимикапрекустодоманиюмная кирка стала копать быстрее\nтеперь с басахи выпадают ягоды басахи\n\nв инвентаре креатива изменён порядом вещей мода\nв жиж спавнится теперь меньше свиней и гастов\n\nудалены чач мешок и мешок\n\nновый моб жижарик\n\nновая структуры в жуж мире это лабиринт и жаль\n\nновый блок обиум в жуж мире\nтеперь после убийства овцы без яйца падает яйцо\nи после удара от игрока с некоторым шансом теперь на всех накладывается левитация и идёт дождь и начнёт стрелятся и взрываться, очищается инвентарь, телепортируется\n\nтеперь с неё падает гораздо больше опыта\n\nудалены: зелье поноса и жуж зелье\n\nдобавлено зелье просветления\nовца без яйца теперь босс и у неё новая текстура\n\nперекомпелирован код",
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-08-18T16:45:49.304Z",
+  "last_modified_by_me": "2025-08-18T16:45:49.304Z",
+  "content_last_modified": "2025-08-18T16:45:49.304Z",
+  "created": "2025-08-18T16:30:43.809Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "zhuzh0.9.0-1.16.5.jar",
+  "drive_id": "16g1MeUNUSVZKBDOb6bh3YcV9KEH3va37",
+  "mime_type": "application/java-archive",
+  "file_extension": "jar",
+  "download_url": "https://drive.google.com/file/d/16g1MeUNUSVZKBDOb6bh3YcV9KEH3va37/view?usp=drive_web",
+  "expected_item_size": 39976623
+}

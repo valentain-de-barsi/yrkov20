@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="monsterchristmasPortrait.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="MonsterChristmas Portrait Enter0000" x="0" y="0" width="424" height="375" frameX="0" frameY="0" frameWidth="486" frameHeight="375"/>
+	<SubTexture name="MonsterChristmas Portrait Enter0001" x="0" y="0" width="424" height="375" frameX="-16" frameY="0" frameWidth="486" frameHeight="375"/>
+	<SubTexture name="MonsterChristmas Portrait Enter0002" x="0" y="0" width="424" height="375" frameX="-26" frameY="0" frameWidth="486" frameHeight="375"/>
+	<SubTexture name="MonsterChristmas Portrait Enter0003" x="0" y="0" width="424" height="375" frameX="-31" frameY="0" frameWidth="486" frameHeight="375"/>
+	<SubTexture name="MonsterChristmas Portrait Enter0004" x="0" y="0" width="424" height="375" frameX="-37" frameY="0" frameWidth="486" frameHeight="375"/>
+	<SubTexture name="MonsterChristmas Portrait Enter0005" x="0" y="0" width="424" height="375" frameX="-46" frameY="0" frameWidth="486" frameHeight="375"/>
+	<SubTexture name="MonsterChristmas Portrait Enter0006" x="0" y="0" width="424" height="375" frameX="-62" frameY="0" frameWidth="486" frameHeight="375"/>
+</TextureAtlas>

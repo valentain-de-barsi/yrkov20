@@ -1,0 +1,37 @@
+{
+  "description": "0.8\n01-02-2022\nисправлен баг теперь мешок в мешок нельзя положить\nтеперь стак в мешке не 64 а 1\nв обычном мешке теперь меньше слотов\n\nновое измерение глаоркс\n\nновые биомы: глаоркс поляна, глаорк лес, глаоркс опушка леса, глаоркс горы, глаоркс лесные холмы, синяя поляна, синий огонь\n\nновые растения: саль вос, мацвета\n\nновые предметы: крылья, космическая материя, глаоркс телепорт\n\nновая еда: ягоды мацвета\n\nновые мобы: глаорксянин, мукоид\n\nновые блоки: тёмная грязь, глир, глир кирпичи, глир стена, глир ступеньки, глир плита, глир резные кирпичи, рапоситио дерево, рапоситио ствол, рапоситио доски, рапоситио ступеньки и плиты, рапоситио калитка и дверь, плита и кнопка, листья рапоситио\n\nновая вкладка творческого режима\n\nпирог из ягод мацветы\n\nблок яиц мукоидов\n\nисправлен баг с жиж топором и лопатой\n\nтеперь амулет здоровья добволяет пару сердец\n\nизменина иконка вкладки жуж и жиж\n\nсмак 1 и смак 2 теперь смака фаза 1 и смак фаза 2\n\n \n\nизменина текстура жопожуя\n\nдобавлены водопады и глир дом\n\nизменён блок брусчатки\n\nобновлены переводы\n\nи так далее..",
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-08-18T16:40:16.383Z",
+  "last_modified_by_me": "2025-08-18T16:40:16.383Z",
+  "content_last_modified": "2025-08-18T16:40:16.383Z",
+  "created": "2025-08-18T16:28:56.380Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "zhuzh0.8for1.16.5.jar",
+  "drive_id": "1JHRBDZWXy-oiKymcBbQCI0adVB9Dg3E-",
+  "mime_type": "application/java-archive",
+  "file_extension": "jar",
+  "download_url": "https://drive.google.com/file/d/1JHRBDZWXy-oiKymcBbQCI0adVB9Dg3E-/view?usp=drive_web",
+  "expected_item_size": 35026944
+}

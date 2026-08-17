@@ -1,0 +1,30 @@
+{
+  "description": "Update",
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-09-26T00:55:30.920Z",
+  "last_modified_by_me": "2025-09-26T00:55:30.920Z",
+  "content_last_modified": "2025-09-26T00:55:30.920Z",
+  "created": "2025-08-27T20:46:19.276Z",
+  "permissions": [
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "0bb9b704-c891-49e8-87d4-3d9b6dd339de.zip",
+  "drive_id": "1hqnMIHywZXhs2_GWkxWgvu0RDMjc77u-",
+  "mime_type": "application/zip",
+  "file_extension": "zip",
+  "download_url": "https://drive.google.com/file/d/1hqnMIHywZXhs2_GWkxWgvu0RDMjc77u-/view?usp=drive_web",
+  "expected_item_size": 133114
+}

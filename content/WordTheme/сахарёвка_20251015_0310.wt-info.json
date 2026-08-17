@@ -1,0 +1,30 @@
+{
+  "description": "Update",
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-10-21T13:10:07.341Z",
+  "last_modified_by_me": "2025-10-21T13:10:07.341Z",
+  "content_last_modified": "2025-10-21T13:10:07.341Z",
+  "created": "2025-10-15T01:10:52.724Z",
+  "permissions": [
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "сахарёвка_20251015_0310.wt",
+  "drive_id": "1CrhkKVYjXhc310-lTMufGd2VtKIM7wEI",
+  "mime_type": "application/zip",
+  "file_extension": "wt",
+  "download_url": "https://drive.google.com/file/d/1CrhkKVYjXhc310-lTMufGd2VtKIM7wEI/view?usp=drive_web",
+  "expected_item_size": 229176
+}

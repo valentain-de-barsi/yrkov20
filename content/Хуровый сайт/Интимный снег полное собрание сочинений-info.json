@@ -1,0 +1,34 @@
+{
+  "starred": false,
+  "editors_can_edit_access": false,
+  "last_modified_by_any_user": "2025-06-26T16:39:45.710Z",
+  "last_modified_by_me": "2025-06-26T16:39:45.710Z",
+  "content_last_modified": "2025-06-26T16:39:45.710Z",
+  "created": "2025-06-26T16:39:46.492Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "Интимный снег полное собрание сочинений",
+  "drive_id": "1X_neW4zDky4qEIj4Xfp4M39xoe-E2Aur",
+  "mime_type": "application/vnd.google-apps.shortcut",
+  "download_url": "https://drive.google.com/file/d/1X_neW4zDky4qEIj4Xfp4M39xoe-E2Aur/view?usp=drive_web"
+}

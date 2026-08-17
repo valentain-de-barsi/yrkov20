@@ -1,0 +1,37 @@
+{
+  "description": "31.05.2021 - 01.06.2021 версия 0.3:\nдобавления:\nжиж корона\nновая структура(данж) жиж замок\nбелый треугольник моб\nмясо картина\nбелый треугольник картина\nновый биом космический жуж\nновый блок космические жуж листья\nкосмичесий жуж ствол\nизменения:\nизменена текстура жиж брони\nтеперь из жиж короля падает жиж корона\nизменены характеристики жаж топора\nанимация жиж короля\nтекстура жуж листьев",
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-08-18T16:37:37.388Z",
+  "last_modified_by_me": "2025-08-18T16:37:37.388Z",
+  "content_last_modified": "2025-08-18T16:37:37.388Z",
+  "created": "2025-08-18T15:55:48.630Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "zhuzhandzhizh0.3.jar",
+  "drive_id": "1r7jX0L77QsxFkC5e8IfRe5YTU_sAer8M",
+  "mime_type": "application/java-archive",
+  "file_extension": "jar",
+  "download_url": "https://drive.google.com/file/d/1r7jX0L77QsxFkC5e8IfRe5YTU_sAer8M/view?usp=drive_web",
+  "expected_item_size": 11962127
+}

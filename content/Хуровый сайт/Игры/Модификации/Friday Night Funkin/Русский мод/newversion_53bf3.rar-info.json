@@ -1,0 +1,37 @@
+{
+  "description": "mod add 14 songs\nmorgenshtern https://www.youtube.com/channel/UCWnqnojAgMdN0fQpr_xByJw\nslava merlow  https://www.youtube.com/channel/UCwAlUoQBC1Tqn0PlrNDDz_A\negor ship and more... https://www.youtube.com/channel/UCBfJ30FMjlKHVjZf4WcJMxA\n\nolga buzova https://www.youtube.com/channel/UCzTom8k7UduI9jcs6umWD9Q\n\nhttps://youtu.be/eYDI8b5Nn5s\n\n1.0\nAddition\n1 new songs\nAddition\ndialogs",
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-08-18T18:44:29.878Z",
+  "last_modified_by_me": "2025-08-18T18:44:29.878Z",
+  "content_last_modified": "2025-08-18T18:44:29.878Z",
+  "created": "2025-08-18T18:37:44.378Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "newversion_53bf3.rar",
+  "drive_id": "1pBlMOC7UlyWv22R3Yco8ZwrCzBWPkotM",
+  "mime_type": "application/x-rar",
+  "file_extension": "rar",
+  "download_url": "https://drive.google.com/file/d/1pBlMOC7UlyWv22R3Yco8ZwrCzBWPkotM/view?usp=drive_web",
+  "expected_item_size": 177415390
+}

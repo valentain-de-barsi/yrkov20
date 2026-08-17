@@ -1,0 +1,36 @@
+{
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-08-11T07:29:09.403Z",
+  "last_modified_by_me": "2025-08-11T07:29:09.403Z",
+  "content_last_modified": "2025-08-11T07:29:09.403Z",
+  "created": "2025-08-11T09:16:55.783Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "saharevica sans serif.ttf",
+  "drive_id": "1taq1WAIG1ytdN6nrW6YG7JWdFpduXxD3",
+  "mime_type": "font/ttf",
+  "file_extension": "ttf",
+  "download_url": "https://drive.google.com/file/d/1taq1WAIG1ytdN6nrW6YG7JWdFpduXxD3/view?usp=drive_web",
+  "expected_item_size": 20516
+}

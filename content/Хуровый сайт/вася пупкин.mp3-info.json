@@ -1,0 +1,36 @@
+{
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-05-14T15:04:00Z",
+  "last_modified_by_me": "2025-05-14T15:04:00Z",
+  "content_last_modified": "2025-05-14T15:04:00Z",
+  "created": "2025-05-14T15:06:30.972Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "вася пупкин.mp3",
+  "drive_id": "1UyVZZ765BRRApnGOjD-El3rg9v4pQmzi",
+  "mime_type": "audio/mpeg",
+  "file_extension": "mp3",
+  "download_url": "https://drive.google.com/file/d/1UyVZZ765BRRApnGOjD-El3rg9v4pQmzi/view?usp=drive_web",
+  "expected_item_size": 78371424
+}

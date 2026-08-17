@@ -1,0 +1,37 @@
+{
+  "description": "19.10.2021 - 27.12.2021\nверсия 0.5\nпереводы обновлены\nисправлена анимация сукина сына\nудалены некоторые не нужные файлы\nв биоме супершиза теперь могут заспавниться зомби, криперы и свинью\nв биоме жиж теперь могут заспавниться свиньи\nтеперь сукин сын может заспавниться только в своей пещер\nобнавлены некоторые текстуры\nновое измерение: адская дрочильня\nновые биомы:off, salt, kaka\nновые мобы: флексожуй, крэйзижуж, ух\nновые блоки: hell block, kassia\nтеперь мясо сукина сына можно приготовить только в коптильне\nновая броня\nновые предметы: жуж сердце, жареное жуж сердце, крутой нагрудник, меч душ, активатор портала в адскую дрочильню\nновая структура: писька из блоков :) 1\nписька из блоков :) 2\nписька из блоков :) 3\nдомик\nбашня\nи там куча всего\nи перевод на уркаинский язык ааааааааа",
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-08-18T16:40:06.342Z",
+  "last_modified_by_me": "2025-08-18T16:40:06.342Z",
+  "content_last_modified": "2025-08-18T16:40:06.342Z",
+  "created": "2025-08-18T15:57:06.093Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "zhuzh0.5for1.16.5.jar",
+  "drive_id": "1Ny6vflYCArOyOq6TALb5TTE730_E5RNr",
+  "mime_type": "application/java-archive",
+  "file_extension": "jar",
+  "download_url": "https://drive.google.com/file/d/1Ny6vflYCArOyOq6TALb5TTE730_E5RNr/view?usp=drive_web",
+  "expected_item_size": 9104052
+}

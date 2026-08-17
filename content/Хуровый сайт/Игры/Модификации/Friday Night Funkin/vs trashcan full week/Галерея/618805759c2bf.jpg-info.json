@@ -1,0 +1,36 @@
+{
+  "starred": false,
+  "editors_can_edit_access": true,
+  "last_modified_by_any_user": "2025-08-18T18:45:44Z",
+  "last_modified_by_me": "2025-08-18T18:45:44Z",
+  "content_last_modified": "2025-08-18T18:45:44Z",
+  "created": "2025-08-18T18:47:46.941Z",
+  "permissions": [
+    {
+      "id": "anyoneWithLink",
+      "type": "anyone",
+      "role": "reader",
+      "kind": "drive#permission",
+      "with_link": true
+    },
+    {
+      "id": "18270198892886417217",
+      "name": "Валентин Барсуков",
+      "type": "user",
+      "role": "owner",
+      "value": "valikbars04@gmail.com",
+      "kind": "drive#permission",
+      "photo_link": "https://lh3.googleusercontent.com/a/ACg8ocJHw-LVHwAR2SlrsI3isFYaoD4iiSYlFJ5szH5dzjkTYtlhC0qt=s64",
+      "email_address": "valikbars04@gmail.com",
+      "domain": "gmail.com",
+      "deleted": false,
+      "pending_owner": false
+    }
+  ],
+  "title": "618805759c2bf.jpg",
+  "drive_id": "1wuh_gRs3CFds3Mn7WJPObImQRCs-dqre",
+  "mime_type": "image/jpeg",
+  "file_extension": "jpg",
+  "download_url": "https://drive.google.com/file/d/1wuh_gRs3CFds3Mn7WJPObImQRCs-dqre/view?usp=drive_web",
+  "expected_item_size": 296140
+}
