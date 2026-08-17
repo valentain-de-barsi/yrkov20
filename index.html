@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Архив / Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <h1 class="logo">АРХИВ ПРОЕКТОВ</h1>
+        <nav class="nav">
+            <a href="index.html" class="active">Главная</a>
+            <a href="games/fnf.html">FNF</a>
+            <a href="games/osu.html">osu!</a>
+            <a href="texts/index.html">Тексты</a>
+        </nav>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="container">
+
+        <!-- Секция с проигрывателем саундтрека страницы -->
+        <section class="card audio-card">
+            <h2>🎵 Саундтрек раздела</h2>
+            <audio controls src="media/track.mp3" class="audio-player"></audio>
+        </section>
+
+        <!-- Галерея с картинками произвольного размера -->
+        <section class="card">
+            <h2>📸 Галерея и скриншоты</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="media/cover.png" alt="Обложка" class="zoomable">
+                    <p class="caption">Обложка альбома / проекта</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="media/screenshot.png" alt="Скриншот" class="zoomable">
+                    <p class="caption">Скриншот из игры</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок скачивания файлов и модов -->
+        <section class="card">
+            <h2>💾 Файлы и архивы модов</h2>
+            <div class="download-list">
+                <a href="archives/mod.zip" class="btn-download">
+                    <span>Скачать мод (.zip)</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
